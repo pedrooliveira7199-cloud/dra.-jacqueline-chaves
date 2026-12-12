@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import retrato from "@/assets/dra-retrato.jpg.asset.json";
+import retrato from "@/assets/dra-retrato-hd.jpg.asset.json";
 import atendimento from "@/assets/atendimento.jpg.asset.json";
 import recepcao from "@/assets/recepcao.jpg.asset.json";
 import consultorio from "@/assets/consultorio.jpg.asset.json";
