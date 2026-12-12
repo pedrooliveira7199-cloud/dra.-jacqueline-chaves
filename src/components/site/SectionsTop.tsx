@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import retrato from "@/assets/dra-retrato-hd.jpg.asset.json";
+import retrato from "@/assets/dra-retrato-ia.jpg.asset.json";
 import atendimento from "@/assets/atendimento.jpg.asset.json";
 import recepcao from "@/assets/recepcao.jpg.asset.json";
 import consultorio from "@/assets/consultorio.jpg.asset.json";
@@ -68,8 +68,8 @@ export function Hero() {
               <img
                 src={retrato.url}
                 alt="Dra. Jacqueline Chaves na recepção da clínica, em frente ao logotipo"
-                width={750}
-                height={904}
+                width={1142}
+                height={1377}
                 fetchPriority="high"
                 className="h-full w-full object-cover object-top"
               />
